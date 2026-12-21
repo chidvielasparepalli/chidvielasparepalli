@@ -8,6 +8,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=180&text=Hi%20I'm%20Chidvielas%20👋&fontAlign=50&fontAlignY=40&color=0:1e3c72,100:2a5298&animation=fadeIn" />
 </p>
 
+<h1 align="center">Chidvielas Parepalli</h1>
 <h3 align="center">Computer Science Engineering student (AI) from Hyderabad, India</h3>
 
 ---
@@ -80,10 +81,13 @@
 
 ## Featured projects
 
+- **[CHIDVI-556](https://github.com/chidvielasparepalli/CHIDVI-556)** — A desktop assistant prototype that uses saved details to help fill out repetitive web forms.
+
+
 - 🔹 **CHIDVI-555**  
 CHIDVI 555 is a personal AI assistant designed to help with coding, productivity, automation, information, and everyday tasks through voice and text interaction. 🤖⚡
 
-- 🔹 **LifeContinuityAI**  
+- 🔹 **[Life Continuity AI](https://github.com/chidvielasparepalli/LifeContinuityAI-TakeOver)**  
 Life Continuity AI is an AI-powered safety system that helps protect and support individuals through automated check-ins, proof-of-life monitoring, trusted-contact alerts, and a real-time safety dashboard. 🛡️🤖
 
 - 🔹 **KAISEL**  
